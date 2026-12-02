@@ -205,3 +205,6 @@
 .q-langlist li{display:flex;align-items:center;gap:.6rem;padding:.5rem .75rem;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);font-size:.9375rem}
 .q-langlist b{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;color:var(--accent);min-width:1.6rem}
 @media (max-width:899px){.q-comp{padding-inline-start:0}.q-tbody{grid-template-columns:1fr}.q-banner{aspect-ratio:16/9}}
+/* app screens sit on dark, not cropped */
+.q-mod .q-pic{background:#14110f}
+.q-mod .q-pic img{object-fit:cover;object-position:50% 12%}
