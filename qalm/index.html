@@ -67,7 +67,7 @@
         <div class="q-word"><img src="../assets/img/qalm/qalm-logo-light.png" alt="QALM" width="426" height="120"><span>Notes Simplified.</span></div>
         <h1 class="t-display cs-h1" id="h1">Stay Focused.<br><em>QALM Writes.</em></h1>
         <p class="cs-sub">Your AI notetaker for meetings, lectures and conversations.</p>
-        <div class="btn-row"><a class="btn btn-primary" href="https://qalm-dgnote.onrender.com/signin.html?up=1" target="_blank" rel="noopener">Start for Free ↗</a><a class="btn btn-ghost" href="#demo">Watch Demo</a></div>
+        <div class="btn-row"><a class="btn btn-primary" href="https://qalm-dgnote.onrender.com/signin.html?up=1" target="_blank" rel="noopener">Start for Free ↗</a><a class="btn btn-ghost" href="#demo">Watch Demo</a><a class="btn btn-ghost" href="https://qalm-dgnote.onrender.com/?install=1" target="_blank" rel="noopener">Install the app ↗</a></div>
         <p class="q-free">90 free minutes · 60 languages</p>
       </div>
       <figure class="q-heroimg reveal"><img src="../assets/img/qalm/hero.webp" alt="QALM on a tablet and a phone on a meeting table: Solo recording at 24:08, with the meeting summary and action items" width="932" height="610" fetchpriority="high"></figure>
@@ -235,7 +235,7 @@
   <section class="cs-cta reveal" aria-labelledby="cta-title">
     <h2 class="t-display cs-h2" id="cta-title">Meet Better. <em>Stay QALM.</em></h2>
     <p class="cs-p">Less paperwork. More meaningful conversations.</p>
-    <div class="btn-row"><a class="btn btn-primary" href="https://qalm-dgnote.onrender.com/signin.html?up=1" target="_blank" rel="noopener">Start for Free ↗</a></div>
+    <div class="btn-row"><a class="btn btn-primary" href="https://qalm-dgnote.onrender.com/signin.html?up=1" target="_blank" rel="noopener">Start for Free ↗</a><a class="btn btn-ghost" href="https://qalm-dgnote.onrender.com/?install=1" target="_blank" rel="noopener">Install the app ↗</a></div>
     <p class="q-sign">QALM — Notes Simplified.<br>A product of ForgeHype.</p>
   </section>
 </div>
@@ -268,5 +268,10 @@ tabs.forEach(function(b,i){b.onclick=function(){show(b)};b.onkeydown=function(e)
 </script>
 <script src="../assets/js/page.js?v=20261030b" defer></script>
 <script src="../assets/js/analytics.js?v=2" defer></script>
+<script>
+/* Wake the QALM app server (it sleeps when idle) while the visitor reads this page, so it is ready when they tap Start or Install. */
+(function(){var u='https://qalm-dgnote.onrender.com/api/plans';function ping(){try{fetch(u,{mode:'no-cors',cache:'no-store',credentials:'omit'}).catch(function(){});}catch(e){}}
+ping();setInterval(function(){if(document.visibilityState==='visible')ping();},600000);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')ping();});})();
+</script>
 </body>
 </html>
