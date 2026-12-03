@@ -269,8 +269,9 @@ tabs.forEach(function(b,i){b.onclick=function(){show(b)};b.onkeydown=function(e)
 <script src="../assets/js/page.js?v=20261030b" defer></script>
 <script src="../assets/js/analytics.js?v=2" defer></script>
 <script>
-/* Wake the QALM app server (it sleeps when idle) while the visitor reads this page, so it is ready when they tap Start or Install. */
-(function(){var u='https://qalm-dgnote.onrender.com/api/plans';function ping(){try{fetch(u,{mode:'no-cors',cache:'no-store',credentials:'omit'}).catch(function(){});}catch(e){}}
+/* Wake the QALM app server while the visitor reads this page, so it is ready when they tap Start or Install.
+   Turned off: the server is on a paid Render instance and no longer sleeps. Set WAKE to true to use it again. */
+(function(){var WAKE=false;if(!WAKE)return;var u='https://qalm-dgnote.onrender.com/api/plans';function ping(){try{fetch(u,{mode:'no-cors',cache:'no-store',credentials:'omit'}).catch(function(){});}catch(e){}}
 ping();setInterval(function(){if(document.visibilityState==='visible')ping();},600000);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')ping();});})();
 </script>
 </body>
