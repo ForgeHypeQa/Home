@@ -1633,3 +1633,4 @@ html.fl-dim .wa-float:not(.hidden),html.fl-dim .scroll-arrows{opacity:.4}
 .work-link:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 .work-more{display:block;margin-top:6px;color:var(--accent);font-weight:600}
 .wk-live{text-align:center;margin:var(--s-3) 0 0;font-size:.9375rem}
+.menu .m-qalm small{display:block;font-size:.42em;font-weight:500;letter-spacing:0;opacity:.6;margin-top:.1em}
