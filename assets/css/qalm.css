@@ -217,3 +217,6 @@ html.cs-light .nav{--mix:0;--canvas-rgb:20,17,15;--text-primary:rgb(239,233,225)
 html.cs-light .nav .nav-inner,html.cs-light .nav.scrolled .nav-inner{background:rgba(20,17,15,.88)}
 html.cs-light .nav .nav-toggle span{background:#f4efe9}
 .q-word img{display:block;width:min(280px,62vw);height:auto}
+.q-heroimg{margin:0;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.1);box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.q-heroimg img{display:block;width:100%;height:auto}
+.q-mod .q-pic img{object-fit:cover;object-position:center}
