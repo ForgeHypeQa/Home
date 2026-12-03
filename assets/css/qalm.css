@@ -212,3 +212,8 @@
 .q-hero .cs-h1{font-size:clamp(2.5rem,4.4vw,4.75rem)}
 .q-hero .cs-h1 em{white-space:normal}
 @media (min-width:900px) and (max-width:1180px){.q-hgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.q-comp{padding-inline-start:70px}.q-phone{width:120px;height:250px}}
+/* QALM page: the site menu bar is dark, to sit on the dark top section */
+html.cs-light .nav{--mix:0;--canvas-rgb:20,17,15;--text-primary:rgb(239,233,225);--text-secondary:rgb(170,162,152);--line:rgba(239,233,225,.1);--line-strong:rgba(239,233,225,.16);color:var(--text-primary)}
+html.cs-light .nav .nav-inner,html.cs-light .nav.scrolled .nav-inner{background:rgba(20,17,15,.88)}
+html.cs-light .nav .nav-toggle span{background:#f4efe9}
+.q-word img{display:block;width:min(280px,62vw);height:auto}
