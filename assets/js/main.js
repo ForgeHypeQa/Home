@@ -395,6 +395,11 @@
     const p = clamp((innerHeight * 0.95 - r.top) / (innerHeight * 0.5), 0, 1);
     if (Math.abs(p - qP) > 0.004 || (p === 1 && qP !== 1) || (p === 0 && qP !== 0)) { qP = p; qatarMedia.style.setProperty('--p', p.toFixed(3)); }
   }
+  // six-problems film and the six fix films play at 0.7x so the text can be read
+  $$('.stack-film video, video[poster*="six-problems"]').forEach(v => {
+    const slow = () => { v.defaultPlaybackRate = 0.7; v.playbackRate = 0.7; };
+    slow(); v.addEventListener('loadedmetadata', slow); v.addEventListener('play', slow);
+  });
   // videos below the fold: load and play only when near, pause when away
   $$('video.qvid, video.pvid').filter(v => !v.closest('.stack-film')).forEach(v => {   // fix-card films are driven by the stack (front card only)
     v.addEventListener('error', () => v.classList.add('no-src'), true);
