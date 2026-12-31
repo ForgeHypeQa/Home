@@ -1637,3 +1637,10 @@ html.fl-dim .wa-float:not(.hidden),html.fl-dim .scroll-arrows{opacity:.4}
 
 /* 9 Dec 2026: seven menu links. Between the phone menu and a full-width bar, keep the logo whole and tighten the links */
 @media (min-width:861px) and (max-width:1020px){.nav .brand{flex:0 0 auto}.nav-links{gap:0}.nav-links a{font-size:.875rem;padding:.55rem .34rem}.nav-inner{gap:var(--s-2)}}
+
+/* our works: Smile row (31 Dec 2026) */
+.wk-smile{display:inline-flex;align-items:center;gap:.24em}
+.wk-smile svg{height:.95em;width:auto;flex:none}
+.wk-shot{display:block;width:fit-content;margin-inline:auto}
+.wk-shot img{display:block;width:min(66vw,280px);height:auto}
+@media (max-width:599px){.wk-smile+.wk-sub{flex-basis:100%}}
